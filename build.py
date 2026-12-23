@@ -131,7 +131,7 @@ def write_manifest(exe: Path) -> Path:
     manifest = {
         "version": VERSION,
         "published": BUILD,
-        "notes": "设置区重构为「设置中心」并加入 PCL 式内存优化：自动读取物理内存、"
+        "notes": "设置区重构为「设置中心」并加入内存优化：自动读取物理内存、"
                  "三档场景预设一键分配内存，可选 GC 策略与进程优先级；日志页新增崩溃原因中文诊断，"
                  "把 Java 版本、内存不足、模组冲突等常见错误翻译成人话和处理建议。",
         "min_version": "1.0.0",

@@ -172,7 +172,7 @@ def prepare(
         "quickPlayRealms": "",
     }
 
-    # ---- JVM 参数：内存与 GC（PCL 式内存优化） ----
+    # ---- JVM 参数：内存与 GC ----
     jvm_args: list[str] = [
         f"-Xmx{int(config['memory_mb'])}M",
         f"-Xms{int(config['min_memory_mb'])}M",

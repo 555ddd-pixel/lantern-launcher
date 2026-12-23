@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""全局配置：便携式存储，所有数据都放在程序目录下（类似 PCL 的绿色版）。"""
+"""全局配置：便携式存储，所有数据都放在程序目录下。"""
 from __future__ import annotations
 
 import json

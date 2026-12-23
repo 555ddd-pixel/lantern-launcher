@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """版本元数据解析：rules 判定、库/资源展开、启动参数占位符替换。
 
-这里实现的是 Minecraft 官方公开的启动协议，与 PCL2 无代码关系。
+这里实现的是 Minecraft 官方公开的启动协议。
 """
 from __future__ import annotations
 

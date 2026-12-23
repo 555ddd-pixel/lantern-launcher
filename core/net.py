@@ -20,7 +20,7 @@ from typing import Callable, Optional
 USER_AGENT = "LanternLauncher/1.0 (+https://github.com/) Python-urllib"
 _CHUNK = 256 * 1024
 
-# 官方域名 -> BMCLAPI 镜像（国内加速，由 bangbang93 提供，PCL 等启动器同样在用）
+# 官方域名 -> BMCLAPI 镜像（国内加速，由 bangbang93 提供）
 MIRROR_RULES = (
     ("https://launchermeta.mojang.com", "https://bmclapi2.bangbang93.com"),
     ("https://piston-meta.mojang.com", "https://bmclapi2.bangbang93.com"),

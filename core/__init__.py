@@ -1,10 +1,8 @@
 # -*- coding: utf-8 -*-
 """老张的minecraft启动器 —— 一个独立实现的 Minecraft: Java 版启动器。
 
-本项目为「净室实现」：参考的是 Minecraft 官方公开的启动协议
-（version_manifest / version json / 下载源 API）与 PCL2 的公开架构说明，
-不包含 PCL2 的任何源代码。PCL2 使用自定义《PCL 分发有限许可》，
-其代码不可直接移植，详见 README。
+本项目基于 Minecraft 官方公开的启动协议
+（version_manifest / version json / 下载源 API）独立实现。
 """
 
 __version__ = "1.6.0"
