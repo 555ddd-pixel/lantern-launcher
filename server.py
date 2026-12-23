@@ -975,7 +975,8 @@ class Handler(BaseHTTPRequestHandler):
         # ---------- 实时版本监听 ----------
         if path == "/api/live/check":
             fresh = live.poll(announce=True)
-            return self._json({"ok": True, "new": fresh, "live": live.status()})
+            state = live.status()
+            return self._json({"ok": not bool(state["error"]), "new": fresh, "live": state})
 
         # ---------- 皮肤 ----------
         if path == "/api/skin/preview":

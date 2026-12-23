@@ -2373,7 +2373,7 @@ async function checkLiveNow(btn) {
       method: "POST", body: "{}",
     });
     $("#liveCheckText").textContent = live.last_check
-      ? `清单检查 ${new Date(live.last_check * 1000).toLocaleTimeString()}`
+      ? `${new Date(live.last_check * 1000).toLocaleTimeString()} · ${live.duration ?? 0}s`
       : "";
     if (fresh && fresh.length) {
       const names = fresh.slice(0, 4).map((v) => v.id).join("、");
